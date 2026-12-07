@@ -8,5 +8,3 @@ window.FIREBASE_CONFIG = {
   messagingSenderId: "547298639836",
   appId: "1:547298639836:web:046e122993626ce8375919"
 };
-
-*/
