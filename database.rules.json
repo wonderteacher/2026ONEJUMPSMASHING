@@ -1,0 +1,27 @@
+{
+  "rules": {
+    "ojs2026": {
+      "results": {
+        ".read": true,
+        ".write": true,
+        "$matchId": {
+          ".validate": "newData.hasChildren(['status']) && (newData.child('status').val() == 'live' || (newData.child('status').val() == 'done' && newData.child('a').isNumber() && newData.child('b').isNumber() && newData.child('a').val() >= 0 && newData.child('a').val() <= 30 && newData.child('b').val() >= 0 && newData.child('b').val() <= 30))"
+        }
+      },
+      "schedule": {
+        ".read": true,
+        ".write": true,
+        ".validate": "newData.hasChildren(['slots','matches','updatedAt'])"
+      },
+      "notice": {
+        ".read": true,
+        ".write": true,
+        ".validate": "newData.hasChildren(['text','updatedAt'])"
+      }
+    },
+    "$other": {
+      ".read": false,
+      ".write": false
+    }
+  }
+}
